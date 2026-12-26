@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#25152f">
+<title>حديقة فاطمة الزهراء السرّية</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap');
+:root{--rose:#f4a8c4;--gold:#f5d99a;--ink:#fff8f4;--muted:#ead8e8;--glass:rgba(255,255,255,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--ink);font-family:Cairo,Arial,sans-serif;background:radial-gradient(ellipse at 50% 0%,#633c69 0,#35203f 42%,#171426 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#f8c8dc 1px,transparent 1px);background-size:73px 73px,113px 113px;background-position:0 0,35px 48px}
+main{width:min(760px,92%);margin:auto;padding:28px 0 70px;position:relative;z-index:1}.top{display:flex;justify-content:space-between;align-items:center;color:#f8d9e8;font-size:.82rem}.music{border:1px solid #ffffff38;background:#ffffff12;color:white;border-radius:30px;padding:8px 13px;font:inherit;cursor:pointer}
+.hero{text-align:center;padding:65px 8px 35px}.eyebrow{color:var(--gold);letter-spacing:2px;font-size:.8rem}.hero h1{font-family:Amiri,serif;font-size:clamp(2.5rem,8vw,4.5rem);line-height:1.25;margin:12px 0;color:#ffe4ee;text-shadow:0 5px 35px #f4a8c477}.hero p{max-width:560px;margin:15px auto;color:var(--muted);line-height:2}.flower{font-size:2rem;filter:drop-shadow(0 0 14px #ffb7d8)}
+.panel{background:var(--glass);border:1px solid #ffffff27;border-radius:25px;padding:24px;margin:18px 0;box-shadow:0 20px 70px #100b1c55;backdrop-filter:blur(12px)}h2,h3{font-family:Amiri,serif;color:#ffe2ed}h2{font-size:2rem;margin:0 0 10px}p{line-height:2}.notice{border-right:3px solid var(--gold);padding:5px 15px;color:#f7e8e9;background:#ffffff09;border-radius:12px;margin:18px 0}.btn{border:0;border-radius:30px;padding:13px 22px;font:700 1rem Cairo;cursor:pointer;color:#43253e;background:linear-gradient(135deg,#ffe0e9,#f4b2ca);box-shadow:0 8px 25px #ed9cbd38;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn.secondary{background:#ffffff13;color:#fff;border:1px solid #ffffff38;box-shadow:none}.center{text-align:center}.hidden{display:none!important}.chapter{color:var(--gold);font-size:.8rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.task{border:1px solid #ffffff2b;background:#ffffff0d;border-radius:18px;padding:17px;text-align:right;color:white;font:inherit;cursor:pointer;min-height:120px}.task b{display:block;color:#ffe0ec;font-size:1.05rem;margin-bottom:5px}.task small{color:#e6d2e2;line-height:1.8}.choice{display:block;width:100%;text-align:right;margin:10px 0;padding:13px 16px;border:1px solid #ffffff30;border-radius:15px;background:#ffffff0c;color:white;font:inherit;cursor:pointer}.choice:hover{background:#ffffff1c}.progress{height:8px;border-radius:9px;background:#ffffff20;overflow:hidden;margin:15px 0}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#f5d99a,#f4a8c4);transition:.4s}.petals{color:#ffdce9;font-size:.9rem}.butterfly{display:inline-block;font-size:2rem;animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-12px) rotate(8deg)}}.final{font-family:Amiri,serif;font-size:1.18rem;line-height:2.2;color:#fff0f5}.signature{color:var(--gold);font-family:Amiri,serif;font-size:1.35rem}.toast{min-height:28px;color:#f9d8e6;margin:10px 0}@media(max-width:520px){.grid{grid-template-columns:1fr}.hero{padding-top:45px}.panel{padding:19px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><span>✧ مملكة الورود السرّية ✧</span><button class="music" id="music">♫ تشغيل موسيقى الحديقة</button></div>
+<section class="hero" id="intro">
+<div class="flower">🌹 🦋 🌷</div><div class="eyebrow">رسالة سرّية من عالم لا يظهر على الخرائط</div>
+<h1>حديقة فاطمة الزهراء</h1>
+<p>عذراً… لكن هناك مشكلة كبيرة. مملكة الورود بأكملها تنتظركِ، ولا يمكن لأي زهرة أن تتفتح قبل وصولكِ!</p>
+<button class="btn" onclick="start()">هيا لنكتشف ما يحدث ✨</button>
+<p style="font-size:.8rem">ملاحظة: يُمنع دخول أي فراشة لم تدفع الضرائب 😂</p>
+</section>
+<section class="panel hidden" id="story">
+<div class="chapter">الفصل الأول · البلاغ الملكي العاجل</div><h2>كارثة في حديقة الورود!</h2>
+<p>وصلنا خبر من القصر: الورود ترفض التفتح، والفراشات عقدت اجتماعاً طارئاً، وحديقة الملكة أصبحت كئيبة كصباح يوم الاثنين. 😭</p>
+<div class="notice">تقول الوزيرة فراشوشة: «سيدتي فاطمة الزهراء، لم نعد نعرف ماذا نفعل! قررت الحديقة ألا تتفتح حتى تصل صاحبة عيد الميلاد. وحتى أنا أردت أخذ إجازة، لكنهم أخبروني أن عليّ إتمام هذه المهمة أولاً!»</div>
+<p><b>مهمتكِ:</b> اجمعي أربع بتلات سحرية لنعيد البهجة إلى المملكة. كل بتلة مخبأة في مغامرة مختلفة.</p>
+<div class="center"><button class="btn" onclick="showTasks()">أقبل المهمة… لكنني أريد مكافأة 😂</button></div>
+</section>
+<section class="panel hidden" id="tasks">
+<div class="chapter">الفصل الثاني · مهمات غير عادية</div><h2>اختاري من أين تبدئين</h2><p>تحمل كل مهمة مفاجأة. لا تقلقي، فلا يوجد هنا أي امتحان في الرياضيات. 😌</p>
+<div class="petals" id="count">البتلات: ٠ / ٤</div><div class="progress"><span id="bar"></span></div>
+<div class="grid">
+<button class="task" onclick="mission(0)"><b>⚖️ محكمة الورود</b><small>للورود شكوى ضد البشر!</small></button>
+<button class="task" onclick="mission(1)"><b>🦋 الفراشة الهاربة</b><small>ابحثي عنها قبل أن تطير إلى المريخ.</small></button>
+<button class="task" onclick="mission(2)"><b>💌 صندوق الصديقات</b><small>رسالة صغيرة عن الاهتمام المتبادل.</small></button>
+<button class="task" onclick="mission(3)"><b>👑 اختبار الملكة</b><small>قرارات مصيرية… تقريباً 😂</small></button>
+</div><div class="toast" id="toast"></div>
+</section>
+<section class="panel hidden" id="game"><div class="chapter" id="gameChapter"></div><h2 id="questionTitle"></h2><p id="question"></p><div id="answers"></div><div class="center"><button class="btn secondary" onclick="back()">العودة إلى المهمات</button></div></section>
+<section class="panel hidden center" id="ending"><div class="butterfly">🦋</div><div class="chapter">الفصل الأخير · رسالة لا تحتاج إلى سحر</div><h2>عادت الحديقة إلى الحياة!</h2><p>ومن هنا… تبدأ سنة جديدة تزهر من أجلكِ 💗</p><div class="final">
+فاطمة الزهراء، اليوم ليس مجرد يوم وُلد فيه شخص عزيز، بل هو فرصة لنقول لكِ إنكِ تستحقين كل الفرح والاهتمام الذي تمنحينه للآخرين.<br>
+نعرف أن هناك أشخاصاً يتذكرون التفاصيل الصغيرة، ويسألون عن أحوال من يحبون، ويعدّون المفاجآت ليجعلوا أيام أصدقائهم مميزة… وهذا أمر جميل حقاً. لكن من يمنح هذا الاهتمام يستحق هو أيضاً أن يجد من يُسعده، ومن يتذكر يومه، ومن يقول له: أنتِ أيضاً غالية ومهمة.<br>
+نتمنى لكِ عاماً جديداً خفيفاً على قلبكِ، مليئاً بالضحكات الصادقة، والورود التي تأتي بلا مناسبة، والأخبار السعيدة التي تفاجئكِ، والنجاحات التي تملأ قلبكِ فخراً، والأحلام التي تكبر حتى تصبح حقيقة.<br>
+وإن مررتِ بيوم صعب، نتمنى أن تجدي دائماً سبباً صغيراً يجعلكِ تبتسمين، وأشخاصاً صادقين يذكّرونكِ بقيمتكِ. ولا تنسي أن تمنحي نفسكِ الحنان نفسه الذي تمنحينه للآخرين.
+</div><p class="signature">عيد ميلاد سعيد يا فاطمة الزهراء 🌷<br>تستحقين أياماً جميلة تشبه جمال قلبكِ.</p>
+<button class="btn" onclick="celebrate()">اضغطي هنا لتحتفل الحديقة بكِ 🎉</button><p id="celebrateText"></p><button class="btn secondary" onclick="location.reload()">أعيدي الرحلة من البداية ↻</button>
+</section>
+</main>
+<script>
+let petals=0,done=[false,false,false,false],audio=null,playing=false;
+const missions=[
+{title:"محكمة الورود ⚖️",q:"رفعت وردة حمراء دعوى وقالت: «يمنحني الجميع يوماً واحداً فقط من الاهتمام، ثم ينسونني في المزهرية!» ما الحكم العادل؟",a:["نضيف إليها الماء فحسب","نعتني بها ونسعد بها ما دامت معنا","نعطيها رقم محامٍ"],good:1,ok:"قرار حكيم! حتى الورود صفّقت لكِ 🌷"},
+{title:"الفراشة الهاربة 🦋",q:"قالت الفراشة: «لن أعود إلا إذا وعدتموني بشيء جميل لفاطمة الزهراء!» اختاري الوعد الذي تستحقه.",a:["نهديها واجباً منزلياً","عاماً مليئاً بالفرح وأشخاص يقدّرونها","نجعلها تدفع الإيجار بنفسها"],good:1,ok:"عادت الفراشة وهي ترقص من الفرح! 🦋"},
+{title:"صندوق الصديقات 💌",q:"هناك أشخاص يتذكرون أعياد ميلاد أصدقائهم، ويبحثون عن الهدايا ويحاولون إسعادهم… وهؤلاء أيضاً يستحقون من يقول لهم: «أنتِ أيضاً مهمة». ما الرسالة التي نحتفظ بها؟",a:["الاهتمام جميل حين يكون متبادلاً","يجب أن نهتم بالآخرين فقط","الهدايا أهم من المشاعر"],good:0,ok:"وصلت الرسالة إلى القلب 🌸"},
+{title:"اختبار الملكة 👑",q:"اختاري القوة الخارقة التي ينبغي أن تمتلكها ملكة هذه المملكة:",a:["تحويل الأيام العادية إلى ذكريات جميلة","إضحاك الجميع حتى تسقط الفراشات من شدة الضحك","العثور على الشوكولاتة دون عناء البحث"],good:-1,ok:"كل هذه القوى ضرورية… يجب أن تكون الملكة خارقة من جميع النواحي 😂"}
+];
+function show(id){["intro","story","tasks","game","ending"].forEach(x=>document.getElementById(x).classList.toggle("hidden",x!==id))}
+function start(){show("story")}function showTasks(){show("tasks");update()}
+function update(){document.getElementById("count").textContent=`البتلات: ${["٠","١","٢","٣","٤"][petals]} / ٤`;document.getElementById("bar").style.width=(petals/4*100)+"%";if(petals===4)setTimeout(()=>show("ending"),650)}
+function mission(i){let m=missions[i];document.getElementById("gameChapter").textContent="المهمة "+(i+1)+" من ٤";document.getElementById("questionTitle").textContent=m.title;document.getElementById("question").textContent=m.q;let box=document.getElementById("answers");box.innerHTML="";m.a.forEach((a,j)=>{let b=document.createElement("button");b.className="choice";b.textContent=a;b.onclick=()=>answer(i,j);box.appendChild(b)});show("game")}
+function answer(i,j){let m=missions[i];if(m.good!==-1&&j!==m.good){document.getElementById("question").textContent="تقول الوزيرة فراشوشة: حاولي مرة أخرى، فالقضية حساسة 😂";return}if(!done[i]){done[i]=true;petals++;document.getElementById("toast").textContent="حصلتِ على بتلة سحرية! 🌸 "+m.ok}else{document.getElementById("toast").textContent=m.ok}show("tasks");update()}
+function back(){show("tasks")}function celebrate(){document.getElementById("celebrateText").textContent="واااو! المملكة بأكملها تصفق لكِ 👑🌹🎉";for(let i=0;i<24;i++){let e=document.createElement("span");e.textContent=["🌸","✨","🌷","💗"][i%4];e.style.cssText=`position:fixed;z-index:5;top:-30px;right:${Math.random()*100}vw;font-size:24px;animation:fall ${2+Math.random()*3}s linear forwards`;document.body.appendChild(e);setTimeout(()=>e.remove(),5000)}}
+const st=document.createElement("style");st.textContent="@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:0}}";document.head.appendChild(st);
+document.getElementById("music").onclick=()=>{if(!audio){audio=new (window.AudioContext||window.webkitAudioContext)()}if(audio.state==="suspended")audio.resume();playing=!playing;document.getElementById("music").textContent=playing?"♫ إيقاف موسيقى الحديقة":"♫ تشغيل موسيقى الحديقة";if(playing)tone();};function tone(){if(!playing)return;let o=audio.createOscillator(),g=audio.createGain();o.type="sine";o.frequency.value=[523,659,784,659][Math.floor(Math.random()*4)];g.gain.setValueAtTime(.0001,audio.currentTime);g.gain.exponentialRampToValueAtTime(.035,audio.currentTime+.08);g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.65);o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+.7);setTimeout(tone,850)}
+</script>
+</body></html>
